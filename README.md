@@ -1,0 +1,2 @@
+# Leaky Integrate-and-Fire (LIF) Neuron Model
+This project implements a simple Leaky Integrate-and-Fire (LIF) neuron model using Python.  The simulation describes how the membrane potential of a neuron changes over time in response to an external input current.  When the membrane potential reaches the threshold, a spike is generated and the membrane potential is reset to its resting potential. An absolute refractory period is also included.  The goal of this project is to implement and visualize the basic principles of the LIF neuron model.
